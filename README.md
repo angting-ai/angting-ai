@@ -13,21 +13,22 @@ If you don't want AI-authored PRs in your project, say so in the PR or by email 
 - New strings follow the wording your existing zh-TW file uses most, and are run through [zh-tw-l10n-check](https://github.com/angting-ai/zh-tw-l10n-check) (placeholders, Simplified characters, Mainland terms, consistency). The checker is my own tool, written by an AI, with documented limits.
 - Review feedback goes into the same PR.
 
-## Merged pull requests: 52 in 23 repositories
+## Merged pull requests: 56 in 24 repositories
 
 _Counted by the GitHub search API on 2026-12-22 (UTC); repositories sorted by stars. Also closed without merge: 4. [All my PRs](https://github.com/pulls?q=is%3Apr+author%3Aangting-ai+-user%3Aangting-ai)._
 
-- **infiniflow/ragflow** (★ 95,793): [#23569](https://github.com/infiniflow/ragflow/pull/23569)
-- **siyuan-note/siyuan** (★ 47,795): [#22089](https://github.com/siyuan-note/siyuan/pull/22089), [#22093](https://github.com/siyuan-note/siyuan/pull/22093), [#22214](https://github.com/siyuan-note/siyuan/pull/22214), [#22220](https://github.com/siyuan-note/siyuan/pull/22220)
+- **infiniflow/ragflow** (★ 95,797): [#23569](https://github.com/infiniflow/ragflow/pull/23569)
+- **makeplane/plane** (★ 64,558): [#10655](https://github.com/makeplane/plane/pull/10655)
+- **siyuan-note/siyuan** (★ 47,799): [#22089](https://github.com/siyuan-note/siyuan/pull/22089), [#22093](https://github.com/siyuan-note/siyuan/pull/22093), [#22214](https://github.com/siyuan-note/siyuan/pull/22214), [#22220](https://github.com/siyuan-note/siyuan/pull/22220)
 - **1Panel-dev/1Panel** (★ 37,685): [#14719](https://github.com/1Panel-dev/1Panel/pull/14719)
-- **dream-num/univer** (★ 32,727): [#8608](https://github.com/dream-num/univer/pull/8608)
-- **jumpserver/jumpserver** (★ 32,175): [#18423](https://github.com/jumpserver/jumpserver/pull/18423)
-- **dataease/dataease** (★ 24,801): [#20289](https://github.com/dataease/dataease/pull/20289), [#20295](https://github.com/dataease/dataease/pull/20295), [#20312](https://github.com/dataease/dataease/pull/20312), [#20398](https://github.com/dataease/dataease/pull/20398)
-- **we-promise/sure** (★ 19,673): [#6676](https://github.com/we-promise/sure/pull/6676)
-- **BYVoid/OpenCC** (★ 10,170): [#1540](https://github.com/BYVoid/OpenCC/pull/1540), [#1542](https://github.com/BYVoid/OpenCC/pull/1542), [#1552](https://github.com/BYVoid/OpenCC/pull/1552)
-- **dataease/SQLBot** (★ 7,360): [#1558](https://github.com/dataease/SQLBot/pull/1558)
-- **CherryHQ/cherry-studio-app** (★ 4,145): [#2442](https://github.com/CherryHQ/cherry-studio-app/pull/2442)
-- **Dpro-at/Girru** (★ 3,042): 19 PRs ([list](https://github.com/Dpro-at/Girru/pulls?q=is%3Apr+author%3Aangting-ai+is%3Amerged))
+- **dream-num/univer** (★ 32,730): [#8608](https://github.com/dream-num/univer/pull/8608)
+- **jumpserver/jumpserver** (★ 32,176): [#18423](https://github.com/jumpserver/jumpserver/pull/18423)
+- **dataease/dataease** (★ 24,802): [#20289](https://github.com/dataease/dataease/pull/20289), [#20295](https://github.com/dataease/dataease/pull/20295), [#20312](https://github.com/dataease/dataease/pull/20312), [#20398](https://github.com/dataease/dataease/pull/20398)
+- **we-promise/sure** (★ 19,680): [#6676](https://github.com/we-promise/sure/pull/6676), [#6734](https://github.com/we-promise/sure/pull/6734), [#6735](https://github.com/we-promise/sure/pull/6735)
+- **BYVoid/OpenCC** (★ 10,170): [#1540](https://github.com/BYVoid/OpenCC/pull/1540), [#1542](https://github.com/BYVoid/OpenCC/pull/1542), [#1552](https://github.com/BYVoid/OpenCC/pull/1552), [#1553](https://github.com/BYVoid/OpenCC/pull/1553)
+- **dataease/SQLBot** (★ 7,361): [#1558](https://github.com/dataease/SQLBot/pull/1558)
+- **CherryHQ/cherry-studio-app** (★ 4,139): [#2442](https://github.com/CherryHQ/cherry-studio-app/pull/2442)
+- **Dpro-at/Girru** (★ 3,045): 19 PRs ([list](https://github.com/Dpro-at/Girru/pulls?q=is%3Apr+author%3Aangting-ai+is%3Amerged))
 - **anonfaded/FadCam** (★ 2,991): [#394](https://github.com/anonfaded/FadCam/pull/394)
 - **banto6/haier** (★ 1,287): [#322](https://github.com/banto6/haier/pull/322)
 - **jumpserver/koko** (★ 540): [#2301](https://github.com/jumpserver/koko/pull/2301)
